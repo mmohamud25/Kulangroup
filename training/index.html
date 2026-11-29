@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Kulan Group | Cybersecurity Awareness and Data Protection Training</title>
+<meta name="description" content="90 minute live cybersecurity awareness and data protection training for up to 30 staff. $595 flat per session, live on Google Meet, with quiz, certificates and takeaway sheet." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0A192F;
+    --navy-2:#10233F;
+    --navy-3:#162E52;
+    --mint:#10B981;
+    --mint-dark:#0B8A61;
+    --mint-soft:#E6F7F0;
+    --bg:#FFFFFF;
+    --bg-soft:#F4F7F9;
+    --card:#FFFFFF;
+    --ink:#132033;
+    --muted:#526174;
+    --line:#DCE4EC;
+    --gold:#E9C46A;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0B1526;
+      --bg-soft:#0E1B31;
+      --card:#12233D;
+      --ink:#EDF2F7;
+      --muted:#A9B7C8;
+      --line:#243650;
+      --mint-soft:#0F2E2A;
+      color-scheme: dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;line-height:1.15;margin:0;font-weight:600}
+  p{margin:0}
+  a{color:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* Nav */
+  .nav{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.01em}
+  .mark{width:36px;height:36px;flex:0 0 36px;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-family:"Lora",serif;font-weight:700;font-size:19px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+  .brand small{display:block;font-weight:500;font-size:11px;color:#BFD0E2;letter-spacing:.06em;text-transform:uppercase}
+  .nav-links{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+  .nav-links a{text-decoration:none;font-size:14px;font-weight:600;color:#D7E2EE;padding:9px 11px;border-radius:6px}
+  .nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .nav-cta{background:var(--mint);color:var(--navy) !important;padding:10px 16px !important}
+  .nav-cta:hover{background:#34D399}
+  @media(max-width:760px){ .nav-links a:not(.nav-cta){display:none} }
+
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;padding:56px 0 0;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+  @media(max-width:860px){ .hero-grid{grid-template-columns:1fr} }
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(16,185,129,.16);color:#6EE7B7;border:1px solid rgba(16,185,129,.4);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint)}
+  .hero h1{font-size:clamp(32px,5.2vw,52px);margin:18px 0 16px;max-width:14em}
+  .hero h1 em{font-style:normal;color:var(--mint)}
+  .hero-lede{font-size:18px;color:#C7D5E4;max-width:36em}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:8px;min-height:48px;border:1px solid transparent;cursor:pointer}
+  .btn-mint{background:var(--mint);color:var(--navy)}
+  .btn-mint:hover{background:#34D399}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-ghost:hover{border-color:#fff}
+  .hero-note{font-size:13.5px;color:#93A8BE}
+  .price-card{background:#fff;color:var(--ink);border-radius:14px;padding:26px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+  .price-card .lbl{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .price-row{display:flex;align-items:baseline;gap:10px;margin:6px 0 2px}
+  .price{font-family:"Lora",serif;font-size:56px;font-weight:700;color:var(--navy);line-height:1}
+  @media (prefers-color-scheme: dark){ .price{color:var(--ink)} .price-card{background:var(--card)} }
+  .price-row span{font-weight:600;color:var(--muted)}
+  .price-card ul{list-style:none;margin:16px 0 20px;padding:0;display:grid;gap:10px}
+  .price-card li{display:flex;gap:10px;font-size:14.5px;font-weight:500}
+  .price-card li::before{content:"✓";color:var(--mint-dark);font-weight:800;flex:0 0 auto}
+  .price-card .btn{width:100%}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:1px solid rgba(255,255,255,.14)}
+  @media(max-width:760px){ .facts{grid-template-columns:repeat(2,1fr)} }
+  .fact{padding:20px 16px 24px;border-left:1px solid rgba(255,255,255,.14)}
+  .fact:first-child{border-left:none;padding-left:0}
+  .fact b{display:block;font-family:"Lora",serif;font-size:24px;color:#fff}
+  .fact span{font-size:13px;color:#9FB2C7}
+
+  /* Sections */
+  section{padding:64px 0}
+  .soft{background:var(--bg-soft)}
+  .kicker{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mint-dark);margin-bottom:10px}
+  @media (prefers-color-scheme: dark){ .kicker{color:var(--mint)} }
+  .sec-head{max-width:44em;margin-bottom:30px}
+  .sec-head h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:10px}
+  .sec-head p{color:var(--muted);font-size:16.5px}
+
+  /* Sector tabs */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .tab{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+  .tab:hover{border-color:var(--mint)}
+  .tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){ .tab[aria-selected="true"]{background:var(--mint);color:var(--navy);border-color:var(--mint)} }
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){ .panel{grid-template-columns:1fr} }
+  .panel h3{font-size:21px;margin-bottom:8px}
+  .panel p{color:var(--muted);font-size:15px}
+  .panel h4{margin:0 0 10px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--mint-dark)}
+  @media (prefers-color-scheme: dark){ .panel h4{color:var(--mint)} }
+  .tick{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .tick li{display:flex;gap:10px;font-size:15px}
+  .tick li::before{content:"✓";color:var(--mint-dark);font-weight:800}
+  @media (prefers-color-scheme: dark){ .tick li::before{color:var(--mint)} }
+
+  /* Agenda */
+  .agenda{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .slot{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:18px 22px;border-top:1px solid var(--line)}
+  .slot:first-child{border-top:none}
+  .slot:nth-child(even){background:var(--bg-soft)}
+  @media(max-width:600px){ .slot{grid-template-columns:1fr;gap:4px} }
+  .slot .time{font-weight:800;font-size:13.5px;color:var(--mint-dark);letter-spacing:.02em;padding-top:2px}
+  @media (prefers-color-scheme: dark){ .slot .time{color:var(--mint)} }
+  .slot h3{font-size:17.5px;margin-bottom:3px}
+  .slot p{color:var(--muted);font-size:14.5px}
+
+  /* Included grid */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){ .grid3{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:560px){ .grid3{grid-template-columns:1fr} }
+  .inc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .inc .num{width:38px;height:38px;border-radius:10px;background:var(--mint-soft);color:var(--mint-dark);display:grid;place-items:center;font-weight:800;font-size:16px;margin-bottom:12px}
+  @media (prefers-color-scheme: dark){ .inc .num{color:var(--mint)} }
+  .inc h3{font-size:18px;margin-bottom:6px}
+  .inc p{color:var(--muted);font-size:14.5px}
+
+  /* Booking */
+  .book{background:var(--navy);color:#fff;border-radius:16px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  @media(max-width:860px){ .book{grid-template-columns:1fr} }
+  .book h2{font-size:clamp(25px,3.4vw,34px);margin-bottom:10px}
+  .book .sub{color:#C7D5E4;font-size:16px}
+  .steps{list-style:none;counter-reset:step;margin:0;padding:0;display:grid;gap:18px}
+  .steps li{display:flex;gap:14px}
+  .steps .n{counter-increment:step;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--navy);font-weight:800;display:grid;place-items:center}
+  .steps b{display:block;font-size:15.5px}
+  .steps span{color:#B9C9DA;font-size:14.5px}
+  .book .btn{margin-top:8px}
+  .mail-big{font-size:19px;font-weight:800;color:#6EE7B7;text-decoration:none;word-break:break-all}
+  .mail-big:hover{text-decoration:underline}
+
+  /* FAQ */
+  .faq{max-width:820px}
+  details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:16px;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:52px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;color:var(--mint-dark);font-weight:400;flex:0 0 auto}
+  details[open ] summary::after{content:"×"}
+  details p{padding:0 20px 18px;color:var(--muted);font-size:15px}
+
+  footer{background:var(--navy);color:#B9C9DA;padding:40px 0 30px;font-size:14px}
+  .foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+  footer b{color:#fff}
+  footer a{color:#6EE7B7;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .foot-links{display:grid;gap:6px}
+  .fine{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;color:#8499B0}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="https://kulangroup.com">
+      <span class="mark">K</span>
+      <span>Kulan Group<small>Securing Trust. Assuring Compliance.</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#who">Who it is for</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#included">What is included</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#book">Book a session</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Live staff training</span>
+        <h1>Cybersecurity Awareness and <em>Data Protection</em> Training</h1>
+        <p class="hero-lede">One live 90 minute session that teaches your whole team how to spot scams, protect data and know exactly what to do when something looks wrong. Built for staff who are not technical, in plain language, with activities throughout.</p>
+        <div class="hero-actions">
+          <a class="btn btn-mint" href="mailto:contact@kulangroup.com?subject=Training%20booking%20enquiry">Book by email</a>
+          <a class="btn btn-ghost" href="#agenda">See the 90 minute agenda</a>
+        </div>
+        <p class="hero-note">Delivered live on Google Meet by Kulan Cyber Advisory, the training practice of Kulan Group.</p>
+      </div>
+      <aside class="price-card" aria-label="Price summary">
+        <p class="lbl">One flat price per session</p>
+        <div class="price-row"><span class="price">$595</span><span>flat</span></div>
+        <p style="color:var(--muted);font-size:14.5px">No per person fees. No add ons needed to get the full session.</p>
+        <ul>
+          <li>Up to 30 staff in one session</li>
+          <li>90 minutes, live on Google Meet</li>
+          <li>Short quiz at the end of the session</li>
+          <li>Certificates for everyone who attends</li>
+          <li>Attendance register for your records</li>
+          <li>1 page takeaway sheet for every attendee</li>
+        </ul>
+        <a class="btn btn-mint" href="#book">How booking works</a>
+      </aside>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>90 min</b><span>One focused live session</span></div>
+      <div class="fact"><b>30 staff</b><span>Maximum per session</span></div>
+      <div class="fact"><b>$595</b><span>Flat price, agreed up front</span></div>
+      <div class="fact"><b>Live</b><span>On Google Meet, with questions throughout</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="who">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Who it is for</p>
+      <h2>Made for everyday teams, not IT teams</h2>
+      <p>Most breaches start with one ordinary moment, a clicked link, a rushed payment, a shared password. This training is built for the people who face those moments every day. Pick your sector to see what the session focuses on for you.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Sectors">
+      <button class="tab" role="tab" aria-selected="true" data-sector="education">Education and schools</button>
+      <button class="tab" role="tab" aria-selected="false" data-sector="nonprofit">Nonprofits</button>
+      <button class="tab" role="tab" aria-selected="false" data-sector="business">Small and medium business</button>
+      <button class="tab" role="tab" aria-selected="false" data-sector="health">Healthcare</button>
+      <button class="tab" role="tab" aria-selected="false" data-sector="finance">Financial services</button>
+    </div>
+
+    <div class="panel" id="sectorPanel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="soft" id="agenda">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">The agenda</p>
+      <h2>How the 90 minutes run</h2>
+      <p>Short sections, real examples and an activity in every part, so staff stay engaged and leave with habits they can use the same day.</p>
+    </div>
+    <div class="agenda">
+      <div class="slot"><div class="time">0 to 10 min</div><div><h3>Welcome and why this matters</h3><p>How attacks actually reach ordinary staff, and the simple idea behind the whole session. Stop, check, then act.</p></div></div>
+      <div class="slot"><div class="time">10 to 30 min</div><div><h3>Spotting phishing and scams</h3><p>How to read a suspicious email, text or call, what pressure tactics look like, and how to check a sender before you click or reply.</p></div></div>
+      <div class="slot"><div class="time">30 to 45 min</div><div><h3>Passwords and sign in safety</h3><p>Strong passwords, password managers and multifactor authentication explained plainly, plus why sharing logins puts everyone at risk.</p></div></div>
+      <div class="slot"><div class="time">45 to 60 min</div><div><h3>Protecting data day to day</h3><p>What counts as sensitive data, how to store and share it safely, and the habits that keep personal information out of the wrong hands.</p></div></div>
+      <div class="slot"><div class="time">60 to 75 min</div><div><h3>Payments and wire fraud</h3><p>The payment request scam, how it is set up, and the verification steps to take before any money moves. Stop. Check. Then send.</p></div></div>
+      <div class="slot"><div class="time">75 to 85 min</div><div><h3>When something goes wrong</h3><p>What to do in the first minutes after a click or a mistake, who to tell, and why reporting fast protects the whole organisation.</p></div></div>
+      <div class="slot"><div class="time">85 to 90 min</div><div><h3>Quiz and takeaways</h3><p>A short quiz to lock in the learning, then the 1 page takeaway sheet staff can keep at their desk.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="included">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">What is included</p>
+      <h2>Everything in the $595, nothing held back</h2>
+      <p>One session covers your team and gives you the paperwork to prove the training happened.</p>
+    </div>
+    <div class="grid3">
+      <div class="inc"><div class="num">1</div><h3>Live 90 minute session</h3><p>Delivered live on Google Meet by a real trainer, with time for your staff to ask questions about situations they actually face.</p></div>
+      <div class="inc"><div class="num">2</div><h3>Up to 30 staff</h3><p>Train a whole team, department or full staff group in one sitting, at one flat price for the session.</p></div>
+      <div class="inc"><div class="num">3</div><h3>Activities throughout</h3><p>Spot the scam exercises and short discussions in every section, so the lessons stick better than a video ever could.</p></div>
+      <div class="inc"><div class="num">4</div><h3>Short quiz</h3><p>A 10 question quiz at the end checks understanding and gives you a simple record of what your team learned.</p></div>
+      <div class="inc"><div class="num">5</div><h3>Certificates and register</h3><p>A certificate for everyone who attends, plus a completed attendance register for up to 30 staff for your files.</p></div>
+      <div class="inc"><div class="num">6</div><h3>1 page takeaway sheet</h3><p>The key rules on one page, written for the desk and the break room wall, so the training keeps working after the call ends.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="book" style="padding-top:0;background:transparent">
+  <div class="wrap">
+    <div class="book">
+      <div>
+        <p class="kicker" style="color:#6EE7B7">Book a session</p>
+        <h2>Booking takes one email</h2>
+        <p class="sub">Tell us your organisation, roughly how many staff will attend, and two or three dates that suit you. We reply with a confirmed time and everything your team needs to join.</p>
+        <p style="margin-top:22px"><a class="mail-big" href="mailto:contact@kulangroup.com?subject=Training%20booking%20enquiry">contact@kulangroup.com</a></p>
+        <a class="btn btn-mint" href="mailto:contact@kulangroup.com?subject=Training%20booking%20enquiry">Email to book your session</a>
+      </div>
+      <ol class="steps">
+        <li><span class="n">1</span><div><b>Email us</b><span>Send your organisation name, staff numbers and preferred dates to contact@kulangroup.com.</span></div></li>
+        <li><span class="n">2</span><div><b>Confirm the session</b><span>We agree the date and time with you and send the Google Meet link and joining details for your team.</span></div></li>
+        <li><span class="n">3</span><div><b>Train your team</b><span>Your staff join the live 90 minute session, take the quiz and receive their certificates.</span></div></li>
+        <li><span class="n">4</span><div><b>Keep the records</b><span>You receive the attendance register, quiz results summary and the takeaway sheet for your files.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Questions</p>
+      <h2>Before you book</h2>
+    </div>
+    <div class="faq">
+      <details><summary>How much does it cost?</summary><p>$595 flat for one session, for up to 30 staff. There are no per person fees, and the quiz, certificates, attendance register and takeaway sheet are all included in that price.</p></details>
+      <details><summary>How long is the training and where does it happen?</summary><p>The session runs for 90 minutes, live on Google Meet. Your staff can join from wherever they work, and they can ask questions throughout.</p></details>
+      <details><summary>Who should attend?</summary><p>All staff who use email, handle data or deal with payments, especially staff who are not technical. No IT background is needed, and the session is taught in plain language.</p></details>
+      <details><summary>What if we have more than 30 staff?</summary><p>Book a second session. Each session holds up to 30 staff so everyone can take part in the activities and ask questions.</p></details>
+      <details><summary>What do we receive after the session?</summary><p>Certificates for everyone who attended, the completed attendance register, a summary of the quiz results and the 1 page takeaway sheet to share with your team.</p></details>
+      <details><summary>Can the session focus on our sector?</summary><p>Yes. Tell us your sector when you book and the examples and activities are weighted towards the risks your staff face, whether that is student data, donor information, patient records or payments.</p></details>
+      <details><summary>How do we book?</summary><p>Email contact@kulangroup.com with your organisation name, how many staff will attend and a few dates that suit you. We confirm the session time by email.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div style="max-width:34em">
+        <b>Kulan Group</b>
+        <p style="margin-top:6px">Cybersecurity Awareness and Data Protection Training, delivered by Kulan Cyber Advisory. Securing Trust. Assuring Compliance.</p>
+      </div>
+      <div class="foot-links">
+        <b>Training</b>
+        <a href="#who">Who it is for</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#book">Book a session</a>
+      </div>
+      <div class="foot-links">
+        <b>Kulan Group</b>
+        <a href="https://kulangroup.com">kulangroup.com</a>
+        <a href="mailto:contact@kulangroup.com">contact@kulangroup.com</a>
+        <a href="https://kca.kulangroup.com">Our other work, Kulan Cyber Advisory</a>
+      </div>
+    </div>
+    <p class="fine">Kulan Group LLC. Training sessions are delivered live on Google Meet. Price is $595 flat per session for up to 30 staff.</p>
+  </div>
+</footer>
+
+<script>
+var sectors = {
+  education: {
+    title: "Education and schools",
+    intro: "School and college staff handle student records, parent details and payment information every day, often on shared systems and under time pressure. The session uses school based examples throughout.",
+    risks: ["Phishing emails that look like they come from leadership or a parent", "Student and parent data shared too widely or stored in the wrong place", "Shared logins on shared computers and classroom devices", "Fake invoice and payment requests sent to school offices"],
+    focus: ["Spotting scam emails aimed at busy school offices", "Safe handling of student and parent information", "Password habits that work on shared devices", "What to do first when a staff account looks compromised"]
+  },
+  nonprofit: {
+    title: "Nonprofits",
+    intro: "Small nonprofit teams often do a lot with very few people, which makes donor data, grant information and payments easy targets. The session focuses on simple habits that protect a small team.",
+    risks: ["Donor and beneficiary data held in inboxes and spreadsheets", "Payment and grant scams aimed at finance volunteers and staff", "One person holding every password with no backup plan", "Personal devices used for work with no safety basics in place"],
+    focus: ["Protecting donor and beneficiary information day to day", "Checking payment and grant related requests before acting", "Password and sign in habits for very small teams", "Reporting a problem fast, even when the team is tiny"]
+  },
+  business: {
+    title: "Small and medium business",
+    intro: "For a growing business, one clicked link or one wrong payment can stop work for days. The session gives every member of staff the same clear rules, whatever their role.",
+    risks: ["Invoice fraud and changed bank details on supplier payments", "Staff reusing the same password across work and personal accounts", "Customer data sent to the wrong person by mistake", "No clear plan for who acts first when something goes wrong"],
+    focus: ["The stop and check routine before any payment changes", "Strong passwords and multifactor authentication for everyone", "Handling customer data safely in email and shared files", "A simple first response plan everyone knows"]
+  },
+  health: {
+    title: "Healthcare",
+    intro: "Healthcare teams work with some of the most sensitive personal information there is, in fast moving environments. The session focuses on calm, clear habits that fit clinical and support roles.",
+    risks: ["Patient information viewed, shared or stored in unsafe ways", "Phishing that targets busy clinical and admin staff", "Ransomware that starts with one ordinary email click", "Unattended screens and shared workstations"],
+    focus: ["Protecting patient information in everyday tasks", "Reading suspicious messages under time pressure", "Screen, device and sign in habits for shared spaces", "Escalating a suspected incident without delay"]
+  },
+  finance: {
+    title: "Financial services",
+    intro: "Teams that move money and hold client financial data are targeted every day, often through people rather than systems. The session sharpens the checks staff make before they act.",
+    risks: ["Payment instruction fraud aimed at staff who process transfers", "Client financial data exposed through careless sharing", "Impersonation of clients, executives and regulators", "Weak sign in habits on accounts that hold client money"],
+    focus: ["Verifying payment instructions through a second channel", "Handling client financial data with care at every step", "Recognising impersonation and pressure tactics", "Reporting early so a problem stays small"]
+  }
+};
+
+var panel = document.getElementById("sectorPanel");
+var tabs = document.querySelectorAll(".tab");
+
+function renderSector(key){
+  var s = sectors[key];
+  var risks = s.risks.map(function(r){ return "<li>" + r + "</li>"; }).join("");
+  var focus = s.focus.map(function(f){ return "<li>" + f + "</li>"; }).join("");
+  panel.innerHTML =
+    "<div><h3>" + s.title + "</h3><p>" + s.intro + "</p>" +
+    "<h4 style='margin-top:20px'>Common risks we cover</h4><ul class='tick'>" + risks + "</ul></div>" +
+    "<div><h4>Focus in your session</h4><ul class='tick'>" + focus + "</ul>" +
+    "<p style='margin-top:18px'><a href='#book' style='font-weight:700;color:var(--mint-dark)'>Book this training for your team</a></p></div>";
+  tabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-sector") === key ? "true" : "false"); });
+}
+tabs.forEach(function(t){
+  t.addEventListener("click", function(){ renderSector(t.getAttribute("data-sector")); });
+});
+renderSector("education");
+</script>
+</body>
+</html>
