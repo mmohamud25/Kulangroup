@@ -60,7 +60,8 @@
   .nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
   .nav-cta{background:var(--mint);color:var(--navy) !important;padding:10px 16px !important}
   .nav-cta:hover{background:#34D399}
-  @media(max-width:760px){ .nav-links a:not(.nav-cta){display:none} }
+   .menu-btn{display:none;appearance:none;background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:9px;width:44px;height:44px;font-size:20px;line-height:1;cursor:pointer;align-items:center;justify-content:center;flex:none;margin-left:auto}
+   @media(max-width:760px){ .menu-btn{display:inline-flex} .nav-links{display:none} .nav-in{flex-wrap:nowrap} .nav.menu-open .nav-in{flex-wrap:wrap} .nav.menu-open .nav-links{display:flex;flex-direction:column;width:100%;gap:2px;padding:6px 0 12px} .nav.menu-open .nav-links a:not(.nav-cta){display:block;padding:12px 8px;font-size:16px;border-top:1px solid rgba(255,255,255,.12)} .nav.menu-open .nav-links .nav-cta{margin-top:10px;text-align:center} }
 
   /* Hero */
   .hero{background:var(--navy);color:#fff;padding:56px 0 0;overflow:hidden}
@@ -182,7 +183,8 @@
       <span class="mark">K</span>
       <span>Kulan Group<small>Securing Trust. Assuring Compliance.</small></span>
     </a>
-    <nav class="nav-links" aria-label="Page">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="page-menu" aria-label="Open menu">&#9776;</button>
+    <nav class="nav-links" id="page-menu" aria-label="Page">
       <a href="#who">Who it is for</a>
       <a href="#agenda">Agenda</a>
       <a href="#included">What is included</a>
@@ -400,6 +402,21 @@ tabs.forEach(function(t){
   t.addEventListener("click", function(){ renderSector(t.getAttribute("data-sector")); });
 });
 renderSector("education");
+</script>
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'), nav=document.querySelector('.nav');
+  if(!btn||!nav) return;
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('menu-open');
+    btn.setAttribute('aria-expanded', open?'true':'false');
+    btn.setAttribute('aria-label', open?'Close menu':'Open menu');
+    btn.innerHTML=open?'&times;':'&#9776;';
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click',function(){ nav.classList.remove('menu-open'); btn.setAttribute('aria-expanded','false'); btn.setAttribute('aria-label','Open menu'); btn.innerHTML='&#9776;'; });
+  });
+})();
 </script>
 </body>
 </html>
